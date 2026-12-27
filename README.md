@@ -2,11 +2,26 @@
 
 Tools for running Linux and Windows servers, watching networks and automating fixes with Ansible. I'm Tennyson, an infrastructure engineer in Atlanta.
 
-**How they were built:** I vibe coded these with Claude Code. I decide what each tool should do, and the AI writes most of the code.
+I used Claude Code to build administrative tools that make life easier.
 
 All hosts, names and emails in the pictures are invented.
 
-Click a project to jump to its description.
+Click a picture or a project name to jump to its description.
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="#cve-command-center"><img src="images/cve-dashboard.png" alt="Screenshot of CVE Command Center"><br><b>CVE Command Center</b></a></td>
+<td width="50%" valign="top"><a href="#network-map"><img src="images/network-map.png" alt="Screenshot of Network Map"><br><b>Network Map</b></a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="#ansible-gui"><img src="images/ansible-gui.png" alt="Screenshot of Ansible GUI"><br><b>Ansible GUI</b></a></td>
+<td width="50%" valign="top"><a href="#salt-gui"><img src="images/salt-gui.png" alt="Screenshot of Salt GUI"><br><b>Salt GUI</b></a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="#email-authenticity-verifier"><img src="images/email-verifier.png" alt="Screenshot of Email Authenticity Verifier"><br><b>Email Authenticity Verifier</b></a></td>
+<td width="50%" valign="top"><a href="#eml2pdf"><img src="images/eml2pdf-preview.png" alt="Screenshot of EML2PDF"><br><b>EML2PDF</b></a></td>
+</tr>
+</table>
 
 | Area | Projects |
 | --- | --- |
