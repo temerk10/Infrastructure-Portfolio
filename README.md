@@ -16,7 +16,7 @@ Click a project to jump to its description.
 | Security | [CVE Command Center](#cve-command-center), [Email Authenticity Verifier](#email-authenticity-verifier) |
 | Everyday tools | [EML2PDF](#eml2pdf) |
 
-Projects without a code link are in private repositories. I'm happy to walk through any of them.
+I'm happy to walk through the code of any project.
 
 ## CVE Command Center
 
@@ -38,7 +38,7 @@ There is a Windows version too:
 
 ![The Windows version in dark mode, explaining a port scan](images/network-map-windows.png)
 
-**Built with:** Python, C#, WinUI 3 · **[See the code](https://github.com/temerk10/network-map)** · **[Download](https://github.com/temerk10/network-map/releases)**
+**Built with:** Python, C#, WinUI 3
 
 ## Ansible GUI
 
