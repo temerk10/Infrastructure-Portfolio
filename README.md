@@ -1,11 +1,8 @@
 # Infrastructure Portfolio
 
-Tools for running Linux and Windows servers, watching networks and automating fixes with Ansible.
+I created tools for managing Linux, Windows servers, and automating.
 
 I used Claude Code to build administrative tools that make life easier.
-
-All hosts, names and emails in the pictures are invented.
-
 
 | Area | Projects |
 | --- | --- |
