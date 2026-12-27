@@ -6,10 +6,12 @@ Tools for running Linux and Windows servers, watching networks and automating fi
 
 All hosts, names and emails in the pictures are invented.
 
+Click a project to jump to its description.
+
 | Area | Projects |
 | --- | --- |
-| Linux | [Linux admin tools](#linux-admin-tools), [CVE Command Center](#cve-command-center) |
-| Networking | [Network Map](#network-map), [Firewall manager](#linux-admin-tools) |
+| Linux | [Linux admin tools](#linux-admin-tools), [Task manager](#task-manager), [CVE Command Center](#cve-command-center) |
+| Networking | [Network Map](#network-map), [Firewall manager](#firewall-manager) |
 | Ansible and automation | [Ansible GUI](#ansible-gui), [Ansible playbooks](#ansible-playbooks), [Salt GUI](#salt-gui) |
 | Security | [CVE Command Center](#cve-command-center), [Email Authenticity Verifier](#email-authenticity-verifier) |
 | Everyday tools | [EML2PDF](#eml2pdf) |
@@ -24,7 +26,7 @@ Finds which servers are exposed to known security flaws, puts the most urgent fi
 
 ![The Ansible playbook that the tool wrote for an Apache flaw on two web servers](images/cve-playbook.png)
 
-**Built with:** Python, FastAPI, PostgreSQL, Docker, Ansible · **[See the code](https://github.com/temerk10/CVE-Command-Center)**
+**Built with:** Python, FastAPI, PostgreSQL, Docker, Ansible
 
 ## Network Map
 
@@ -59,13 +61,19 @@ Playbooks for Oracle Linux and Red Hat Enterprise Linux servers:
 
 Small tools for Oracle Linux and Red Hat Enterprise Linux.
 
-The **task manager** shows CPU, memory, disk and network use as it changes, and can stop processes:
+### Task manager
+
+Shows CPU, memory, disk and network use as it changes, and can stop processes:
 
 ![The task manager, with CPU and memory graphs above a list of processes](images/task-manager.png)
 
-The **firewall manager** changes `firewalld` rules, and warns before a change that could cut off SSH:
+### Firewall manager
+
+Changes `firewalld` rules, and warns before a change that could cut off SSH:
 
 ![The firewall manager, with the rules of the public zone and a form to add one](images/firewall.png)
+
+### Other tools
 
 There are also tools for SSD trim, health checks, user audits, backups and failed SSH logins, and troubleshooting notes on joining Linux servers to Active Directory.
 
